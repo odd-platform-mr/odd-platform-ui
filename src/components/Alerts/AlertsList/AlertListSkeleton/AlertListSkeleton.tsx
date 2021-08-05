@@ -1,7 +1,6 @@
 import React from 'react';
 import Skeleton from '@material-ui/lab/Skeleton';
 import { Grid, withStyles } from '@material-ui/core';
-import cx from 'classnames';
 import { styles, StylesType } from './AlertListSkeletonStyles';
 
 interface SkeletonProps extends StylesType {
@@ -13,7 +12,7 @@ const AlertListSkeleton: React.FC<SkeletonProps> = ({
   length,
 }) => {
   const randomSkeletonWidth = () => {
-    const rand = 75 + Math.random() * (90 - 75);
+    const rand = 75 + Math.random() * 15;
     return Math.round(rand);
   };
 
