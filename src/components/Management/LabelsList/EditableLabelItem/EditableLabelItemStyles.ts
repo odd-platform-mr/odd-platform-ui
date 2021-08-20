@@ -3,9 +3,9 @@ import { Theme, createStyles, WithStyles } from '@material-ui/core';
 export const styles = (theme: Theme) =>
   createStyles({
     container: {
+      justifyContent: 'space-between',
       flexWrap: 'nowrap',
       alignItems: 'center',
-      justifyContent: 'space-between',
       padding: theme.spacing(1.5, 1, 1.5, 1),
       borderBottom: '1px solid #EBECF0',
       '&:hover': {
@@ -17,7 +17,6 @@ export const styles = (theme: Theme) =>
     },
     actionsContainer: {
       visibility: 'hidden',
-      justifyContent: 'flex-end',
       '& > :first-child': {
         marginRight: theme.spacing(1),
       },
