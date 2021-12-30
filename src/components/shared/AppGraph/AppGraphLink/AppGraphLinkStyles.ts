@@ -10,7 +10,7 @@ export const styles = (theme: Theme) =>
       stroke: theme.palette.texts.hint,
       strokeWidth: 1,
     },
-    circle: {
+    arrow: {
       fill: theme.palette.texts.hint,
     },
   });

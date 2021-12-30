@@ -60,6 +60,18 @@ const AppGraphLink: React.FC<AppGraphLinkProps> = ({
 
   return (
     <>
+      <defs>
+        <marker
+          id="head"
+          orient="auto"
+          markerWidth="13"
+          markerHeight="14"
+          refX="11"
+          refY="5.6"
+        >
+          <path d="M 0 0 12 6 0 12 3 6" className={classes.arrow} />
+        </marker>
+      </defs>
       <path
         ref={l => {
           if (l) linkRef = l;
@@ -69,12 +81,7 @@ const AppGraphLink: React.FC<AppGraphLinkProps> = ({
         d={drawPath()}
         data-source-id={source.id}
         data-target-id={target.id}
-      />
-      <circle
-        className={classes.circle}
-        r="4"
-        cx={coords.target[0]}
-        cy={coords.target[1]}
+        markerEnd="url(#head)"
       />
     </>
   );
