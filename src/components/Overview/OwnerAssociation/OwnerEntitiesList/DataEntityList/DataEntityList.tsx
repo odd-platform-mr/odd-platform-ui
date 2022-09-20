@@ -5,7 +5,7 @@ import EntityClassItem from 'components/shared/EntityClassItem/EntityClassItem';
 import AlertIcon from 'components/shared/Icons/AlertIcon';
 import EmptyContentPlaceholder from 'components/shared/EmptyContentPlaceholder/EmptyContentPlaceholder';
 import { useAppPaths } from 'lib/hooks';
-import * as S from './DataEntityListStyles';
+import * as S from 'components/Overview/OwnerAssociation/OwnerEntitiesList/DataEntityList/DataEntityListStyles';
 
 interface OverviewDataEntityProps {
   dataEntitiesList: DataEntityRef[];
