@@ -61,11 +61,12 @@ const Filters: React.FC = () => {
         <Button text={t('Clear All')} buttonType='tertiary-m' onClick={handleClearAll} />
       </Grid>
       <S.ListContainer>
-        <CalendarFilter />
+        <CalendarFilter defaultQuery={defaultActivityQuery} />
         <SingleFilter
           key='ds'
           name={t('Datasource')}
           filterName='datasourceId'
+          defaultQuery={defaultActivityQuery}
           filterOptions={datasources}
           dataQA='datasource_filter'
         />
@@ -73,6 +74,7 @@ const Filters: React.FC = () => {
           key='ns'
           filterName='namespaceId'
           name={t('Namespace')}
+          defaultQuery={defaultActivityQuery}
           filterOptions={namespaces}
           dataQA='namespace_filter'
         />
@@ -80,6 +82,7 @@ const Filters: React.FC = () => {
           key='at'
           filterName='eventType'
           name={t('Event type')}
+          defaultQuery={defaultActivityQuery}
           filterOptions={activityEventTypes}
           dataQA='event_type_filter'
         />
@@ -87,12 +90,14 @@ const Filters: React.FC = () => {
           key='tg'
           filterName='tagIds'
           name={t('Tag')}
+          defaultQuery={defaultActivityQuery}
           dataQA='tag_filter'
         />
         <MultipleFilter
           key='ow'
           filterName='ownerIds'
           name={t('Owner')}
+          defaultQuery={defaultActivityQuery}
           dataQA='owner_filter'
           hint={<OwnerFilterHint />}
         />
@@ -100,6 +105,7 @@ const Filters: React.FC = () => {
           key='mbo'
           filterName='userIds'
           name={t('Made by (owner)')}
+          defaultQuery={defaultActivityQuery}
           dataQA='made_by_owner_filter'
           hint={<MadeByOwnerFilterHint />}
         />
@@ -107,6 +113,7 @@ const Filters: React.FC = () => {
           key='mbu'
           filterName='usernames'
           name={t('Made by (user)')}
+          defaultQuery={defaultActivityQuery}
           dataQA='made_by_user_filter'
           hint={<MadeByUserFilterHint />}
         />
