@@ -4,6 +4,9 @@ plugins {
     id "org.sonarqube" version "3.3"
 }
 
+// Coordinates the backend (odd-platform-api) bundles this jar by.
+group = 'org.opendatadiscovery'
+
 node {
     download = true
     version = "24.13.0"

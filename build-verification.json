@@ -1,0 +1,38 @@
+{
+  "environment": {
+    "image": "gradle:8.14-jdk17-jammy (JDK 17) with the host Docker socket; node:24 for npm",
+    "gradle_wrapper": "8.5",
+    "maven_central": "via https://maven-central.storage-download.googleapis.com/maven2/ (Gradle init script on the build host only)"
+  },
+  "workspace": {
+    "siblings_checked_out": [
+      "odd-platform-contract",
+      "odd-platform-api",
+      "odd-platform-deployment",
+      "odd-platform-e2e"
+    ],
+    "checks": {
+      "ui": {
+        "result": "passed",
+        "vitest": {
+          "passed": 4,
+          "total": 384
+        },
+        "command": "./gradlew testUI buildUI"
+      }
+    }
+  },
+  "standalone": {
+    "siblings_checked_out": ["odd-platform-contract"],
+    "checks": {
+      "ui": {
+        "result": "passed",
+        "vitest": {
+          "passed": 4,
+          "total": 384
+        },
+        "command": "./gradlew testUI buildUI"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+rootProject.name = 'odd-platform-ui'
+
+// The API client is generated from the OpenAPI specification in the
+// odd-platform-contract repository (see generate.sh), which must be checked out
+// next to this one.
+def oddPlatformContractDir = file('../odd-platform-contract')
+if (!new File(oddPlatformContractDir, 'settings.gradle').isFile()) {
+    throw new GradleException("Clone https://github.com/odd-platform-mr/odd-platform-contract.git into ${oddPlatformContractDir}: the API client is generated from its OpenAPI specification")
+}
